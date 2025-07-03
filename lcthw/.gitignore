@@ -1,0 +1,12 @@
+*.*
+*
+!*/
+!*.[ch]
+!.cpp
+!.cc
+!makefile
+!Makefile
+!.gitignore
+!README
+/glibc
+

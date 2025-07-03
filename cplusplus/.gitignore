@@ -1,0 +1,13 @@
+*.*
+*
+!*.mk
+!*.[cSh]
+!*.cc
+!*.cpp
+!*/
+!makefile
+!Makefile
+!.gitignore
+!README
+!README.md
+!LICENSE

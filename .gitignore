@@ -1,0 +1,9 @@
+*.*
+*
+!*/
+!makefile
+!Makefile
+!.gitignore
+!README
+/lcthw/glibc
+

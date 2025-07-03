@@ -1,0 +1,14 @@
+*.*
+*
+!*/
+!*.[dch]
+!*.dat
+!*.cpp
+!*.cc
+!*.mk
+!*.v
+!*.sv
+!makefile
+!Makefile
+!.gitignore
+!README
