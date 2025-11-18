@@ -1,7 +1,8 @@
 #include <stdio.h>
 
-int main(int argc,char *argv[])
+int main()
 {
-	puts("Hello World!");
+	printf("Hello World!\n");
+	printf("%03x\n", 10);
 	return 0;
 }
